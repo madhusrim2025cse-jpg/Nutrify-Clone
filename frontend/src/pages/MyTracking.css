@@ -1,0 +1,128 @@
+.tracking-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.tracking-mode-tabs {
+  display: inline-flex;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  padding: 4px;
+}
+
+.tracking-mode-tab {
+  padding: 7px 16px;
+  border-radius: var(--radius-pill);
+  border: none;
+  background: transparent;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+}
+
+.tracking-mode-tab.active {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.tracking-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.tracking-history-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.tracking-history-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tracking-history-header h3 {
+  font-size: 1.15rem;
+}
+
+.tracking-table-wrap {
+  overflow-x: auto;
+}
+
+.tracking-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+.tracking-table th {
+  text-align: left;
+  padding: 13px 20px;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tracking-table td {
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.92rem;
+  vertical-align: middle;
+}
+
+.tracking-table tr:last-child td {
+  border-bottom: none;
+}
+
+.tracking-food-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tracking-food-img {
+  width: 44px;
+  height: 44px;
+  border-radius: 9px;
+  object-fit: cover;
+  background-color: var(--color-bg-alt);
+  flex-shrink: 0;
+}
+
+.tracking-food-name {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.tracking-food-cat {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 1020px) {
+  .tracking-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .tracking-summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

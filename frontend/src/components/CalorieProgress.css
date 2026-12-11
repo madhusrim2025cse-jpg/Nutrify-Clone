@@ -1,0 +1,139 @@
+.calorie-hero-panel {
+  background-color: var(--color-primary);
+  color: #f8f7f0;
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+  box-shadow: var(--shadow-md);
+}
+
+.calorie-hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.calorie-hero-kicker {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 4px;
+}
+
+.calorie-hero-top h3 {
+  color: #ffffff;
+  font-size: 1.35rem;
+}
+
+.calorie-hero-target-pill {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.calorie-hero-body {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+
+.calorie-ring-svg-wrap {
+  position: relative;
+  width: 164px;
+  height: 164px;
+  flex-shrink: 0;
+}
+
+.calorie-ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.calorie-ring-kcal {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1;
+}
+
+.calorie-ring-caption {
+  font-size: 0.74rem;
+  color: rgba(248, 247, 240, 0.75);
+  margin-top: 4px;
+}
+
+.calorie-hero-metrics {
+  flex: 1;
+  min-width: 190px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.calorie-metric-tile {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+
+.calorie-metric-tile span {
+  display: block;
+  font-size: 0.74rem;
+  color: rgba(248, 247, 240, 0.72);
+}
+
+.calorie-metric-tile strong {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+.calorie-goal-editor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.calorie-goal-editor label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: rgba(248, 247, 240, 0.85);
+}
+
+.calorie-goal-input {
+  width: 108px;
+  padding: 6px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-xs);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+.calorie-goal-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
